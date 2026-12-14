@@ -19,8 +19,7 @@
     "./*": "./dist/*.js"
   },
   "files": [
-    "dist",
-    "!dist/eslint.config.*"
+    "dist"
   ],
   "license": "Apache-2.0",
   "name": "@elimity/insights-sdk",
