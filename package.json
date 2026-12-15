@@ -1,12 +1,12 @@
 {
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/express": "^5.0.3",
     "@types/lodash": "^4.17.20",
     "@types/node": "^22.15.33",
-    "@typescript-eslint/eslint-plugin": "^8.75.0",
-    "@typescript-eslint/parser": "^8.75.0",
-    "eslint": "^8.57.1",
-    "prettier": "^3.5.3"
+    "eslint": "^10.17.0",
+    "prettier": "^3.5.3",
+    "typescript-eslint": "^8.75.0"
   },
   "dependencies": {
     "@bufbuild/protobuf": "^2.11.0",
